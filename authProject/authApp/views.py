@@ -18,7 +18,7 @@ def register_view(request):
             return 'success'
     else:
         form = UserCreationForm()
-    return render()
+    return render(request,'auth/register.html',{'form':form} ) 
 
 
 
