@@ -1,0 +1,7 @@
+{% extends "layout/app.html" %}
+
+
+{% block content%}
+<h1>DashBoard : {{ request.user.username }}</h1>
+ <a href="{% url 'logout' %} " class="btn btn-default">LogOut</a>
+{% endblock %}
